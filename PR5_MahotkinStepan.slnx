@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HashPassword/HashPassword.csproj" />
+  <Project Path="PR5_MahotkinStepan/PR5_MahotkinStepan.csproj" />
+</Solution>
